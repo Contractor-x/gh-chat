@@ -5,8 +5,8 @@
   "description": "Chat with GitHub developers directly from their profiles",
   "author": "",
   "scripts": {
-    "dev": "plasmo dev",
-    "build": "plasmo build",
+    "dev": "node init && plasmo dev",
+    "build": "node init && plasmo build",
     "package": "plasmo package"
   },
   "dependencies": {
